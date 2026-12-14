@@ -1,0 +1,32 @@
+{
+  "manifestVersion": 2,
+  "publisher": "avonar",
+  "id": "launchd-jobs",
+  "name": "Launchd Jobs",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Inspect macOS launchd services and manage your own LaunchAgents locally.",
+  "engines": { "orca": ">=1.4.306" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "worker.mjs",
+  "contributes": {
+    "panels": [
+      {
+        "id": "jobs",
+        "title": "Launchd Jobs",
+        "icon": "calendar",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ],
+    "commands": [
+      { "id": "open", "title": "Launchd Jobs: Open" },
+      { "id": "create", "title": "Launchd Jobs: Create Job" },
+      { "id": "refresh", "title": "Launchd Jobs: Refresh" },
+      { "id": "run", "title": "Launchd Jobs: Run Job" },
+      { "id": "search", "title": "Launchd Jobs: Search Jobs" }
+    ]
+  },
+  "capabilities": []
+}

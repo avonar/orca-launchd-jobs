@@ -1,0 +1,6 @@
+node_modules/
+.orca/
+.DS_Store
+dist/
+*.zip
+/orca-sidebar-icons.png

@@ -1,0 +1,23 @@
+{
+  "name": "orca-launchd-jobs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "test": "tsx --test test/*.test.ts && orca plugin test src",
+    "integration": "tsx test/integration.ts",
+    "check": "npm run build && npm test && orca plugin check dist"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
